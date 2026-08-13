@@ -1,0 +1,54 @@
+PROJECT 2 — PPI NETWORK MODULE ANALYSIS
+============================================================
+
+Network nodes: 26
+Network edges: 36
+Connected components: 9
+Modules detected: 11
+
+MODULES
+------------------------------------------------------------
+Module 1 (6 genes, 8 edges)
+Hub genes: INHBA
+Genes: COL11A1;GREM1;INHBA;MMP1;PTHLH;TNFAIP6
+
+Module 2 (5 genes, 6 edges)
+Hub genes: COL4A1;COL4A2;LOXL2
+Genes: COL4A1;COL4A2;LAMC2;LOXL2;MFAP2
+
+Module 3 (4 genes, 4 edges)
+Hub genes: KRT78
+Genes: CRNN;KRT78;PDPN;TMPRSS11B
+
+Module 4 (4 genes, 5 edges)
+Hub genes: PLAU;SERPINE1
+Genes: MMP12;PLAU;PLAUR;SERPINE1
+
+Module 5 (1 genes, 0 edges)
+Hub genes: ENDOU
+Genes: ENDOU
+
+Module 6 (1 genes, 0 edges)
+Hub genes: ISG15
+Genes: ISG15
+
+Module 7 (1 genes, 0 edges)
+Hub genes: MAL
+Genes: MAL
+
+Module 8 (1 genes, 0 edges)
+Hub genes: MAMDC2
+Genes: MAMDC2
+
+Module 9 (1 genes, 0 edges)
+Hub genes: PPP1R3C
+Genes: PPP1R3C
+
+Module 10 (1 genes, 0 edges)
+Hub genes: SH3BGRL2
+Genes: SH3BGRL2
+
+Module 11 (1 genes, 0 edges)
+Hub genes: WDR66
+Genes: WDR66
+

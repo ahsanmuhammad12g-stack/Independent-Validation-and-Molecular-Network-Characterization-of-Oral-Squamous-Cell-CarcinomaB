@@ -1,0 +1,8 @@
+PROJECT 2 — FUNCTIONAL ENRICHMENT
+==================================================
+
+Input genes: 10
+Enrichment terms returned: 88
+Organism: Homo sapiens
+Method: g:Profiler g:SCS
+Significance threshold: 0.05

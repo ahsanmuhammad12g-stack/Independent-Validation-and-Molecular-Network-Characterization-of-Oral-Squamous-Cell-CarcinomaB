@@ -1,0 +1,107 @@
+PROJECT 2 — FINAL INTEGRATED BIOMARKER REPORT
+===========================================================================
+
+PROJECT OVERVIEW
+---------------------------------------------------------------------------
+Project 2 evaluated reproducibility of Project 1 OSCC biomarker candidates using an independent validation dataset and subsequently characterized the validated candidates using protein-protein interaction network analysis, hub-gene analysis, network module detection, functional enrichment, and integrated biomarker prioritization.
+
+The independent validation dataset was analyzed separately from the Project 1 discovery dataset. GSE30784 was not treated as external validation.
+
+INDEPENDENT VALIDATION RESULTS
+---------------------------------------------------------------------------
+Total validation biomarkers: 26
+Validated biomarkers: 26
+Strong validation: 0
+Moderate validation: 0
+Direction only: 0
+Not replicated: 0
+
+PPI NETWORK CHARACTERIZATION
+---------------------------------------------------------------------------
+PPI hub/network genes analyzed: 10
+
+Top network hub genes:
+1. MMP1
+2. SERPINE1
+3. INHBA
+4. LOXL2
+5. COL11A1
+6. LAMC2
+7. COL4A1
+8. PLAU
+9. COL4A2
+10. PLAUR
+
+PPI NETWORK MODULES
+---------------------------------------------------------------------------
+Modules detected: 11
+Largest module size: 6
+
+Module summary:
+Module 1: 6 genes | hubs: INHBA
+Module 2: 5 genes | hubs: COL4A1;COL4A2;LOXL2
+Module 3: 4 genes | hubs: KRT78
+Module 4: 4 genes | hubs: PLAU;SERPINE1
+Module 5: 1 genes | hubs: ENDOU
+Module 6: 1 genes | hubs: ISG15
+Module 7: 1 genes | hubs: MAL
+Module 8: 1 genes | hubs: MAMDC2
+Module 9: 1 genes | hubs: PPP1R3C
+Module 10: 1 genes | hubs: SH3BGRL2
+
+FUNCTIONAL ENRICHMENT
+---------------------------------------------------------------------------
+Enrichment terms returned: 88
+
+Top enrichment terms:
+1. Assembly of collagen fibrils and other multimeric structures
+2. extracellular matrix
+3. external encapsulating structure
+4. Extracellular matrix organization
+5. Collagen formation
+6. solid phase of basement membrane
+7. extracellular region
+8. basement membrane
+9. Degradation of the extracellular matrix
+10. complex of collagen trimers
+
+FINAL BIOMARKER PANEL
+---------------------------------------------------------------------------
+Final panel size: 26
+
+Priority distribution:
+LOWER_PRIORITY: 26
+
+FINAL PANEL VALIDATION STRENGTH CHECK
+---------------------------------------------------------------------------
+WARNING: validation_strength column is NOT PRESENT in the final panel.
+Script 05 should be rerun before treating the integrated priority scores as final.
+
+TOP FINAL BIOMARKERS
+---------------------------------------------------------------------------
+MMP1 — integrated_score=0.400 — LOWER_PRIORITY
+SERPINE1 — integrated_score=0.360 — LOWER_PRIORITY
+INHBA — integrated_score=0.320 — LOWER_PRIORITY
+LOXL2 — integrated_score=0.280 — LOWER_PRIORITY
+COL11A1 — integrated_score=0.240 — LOWER_PRIORITY
+LAMC2 — integrated_score=0.200 — LOWER_PRIORITY
+COL4A1 — integrated_score=0.160 — LOWER_PRIORITY
+PLAU — integrated_score=0.120 — LOWER_PRIORITY
+COL4A2 — integrated_score=0.080 — LOWER_PRIORITY
+PLAUR — integrated_score=0.040 — LOWER_PRIORITY
+
+SCIENTIFIC INTERPRETATION
+---------------------------------------------------------------------------
+Project 2 provides independent reproducibility evidence for Project 1 biomarker candidates and adds molecular-network context to the validated candidate set. Biomarkers supported by independent validation and network connectivity are prioritized for downstream investigation.
+
+The PPI analysis identifies highly connected proteins and network modules that may represent coordinated molecular processes in OSCC. Functional enrichment provides biological context for these network relationships.
+
+These results represent computational validation and network-based prioritization. They do not by themselves establish clinical validity, diagnostic utility, prognostic utility, or therapeutic efficacy.
+
+FINAL OUTPUT FILES
+---------------------------------------------------------------------------
+C:\Users\Asif Computer\Documents\Bioinformatics projects\Project 2\Results\Final_Report\project2_final_statistics.csv
+C:\Users\Asif Computer\Documents\Bioinformatics projects\Project 2\Results\Final_Report\project2_final_overview.png
+C:\Users\Asif Computer\Documents\Bioinformatics projects\Project 2\Results\Final_Report\project2_final_report.txt
+C:\Users\Asif Computer\Documents\Bioinformatics projects\Project 2\Results\PPI_Network\PPI_network_module_summary.csv
+C:\Users\Asif Computer\Documents\Bioinformatics projects\Project 2\Results\PPI_Network\PPI_network_module_assignments.csv
